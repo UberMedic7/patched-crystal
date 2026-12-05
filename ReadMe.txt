@@ -13,20 +13,26 @@ https://discord.com/invite/5Xu54kDeJS
 
 ~~~Retail Changelog~~~
 
+~~3.16b~~
+
+Fixed a bug where Buena's midnight sign-off overwrites the previous radio line
+
+Documented an additional Gligar encounter
+
 ~~3.16a~~
 
-[Hotfix] Fixed a bug that caused trainers to have incorrect sprites/teams and crash the game.
+[Hotfix] Fixed a bug that caused trainers to have incorrect sprites/teams and crash the game
 
 ~~3.16~~
 
-[Experimental] The game can now run on Stadium 2's GB Tower.
+[Experimental] The game can now run on Stadium 2's GB Tower
 
 Mystery Gift from Carrie in Goldenrod Dept. Store now has a 50% chance to yield a random item
 from the already existing item rewards and 50% chance for a random decoration, including
 the innaccessable Tentacool/Unown doll and the Pikachu Bed. Once all decorations are acquired you will only receive
-gift items instead. In addition, the game now saves silently after any type of gift has been given, to prevent savescumming.
+gift items instead. In addition, the game now saves silently after any type of gift has been given, to prevent savescumming
 
-You can now register all available phone numbers into your pokegear at once and this time, save compatibility is intact!
+You can now register all available phone numbers into your pokegear at once and this time, save compatibility is intact
 
 ~~3.15~~
 

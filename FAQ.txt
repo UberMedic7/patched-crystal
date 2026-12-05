@@ -12,8 +12,9 @@ and true Quality of Life features that fit the series' setting and theming.
 
 Here's a full feature list:
 
-A large number of bugs and glitches have been fixed, most notable fixes are: all pokeballs working
-as intented, held items working correctly, no Arbitrary Code Execution along with various battle glitches/bugs and many other issues.
+A large number of bugs and glitches have been fixed, most notable fixes are:
+all pokeballs working as intented, held items working correctly, no Arbitrary Code Execution,
+various battle glitches/bugs and many other issues. 
 
 You can obtain all 251 pokemon without the need to do trades with other Gen 1 and Gen 2 games.
 Version exclusive pokemon can be found in the wild and certain evolution methods have been altered. (More info below)
@@ -25,7 +26,7 @@ TMs are not consumed after being used.
 
 When picking up or receiving TMs as gifts the name of the move will also be shown.
 
-The starter pokemon sprites that are being shown before picking one are in color.
+The starter pokemon sprites that are being shown before picking one are shown in color.
 
 There's a Move Reminder NPC at Move Deleter's house to teach your pokemon forgotten leveling moves.
 
@@ -33,7 +34,7 @@ Catching pokemon yields EXP points.
 
 Berry and apricorn trees drop between 1 to 5 berries/apricorns.
 
-Kurt will finish making balls instantly instead of taking an entire day.
+Kurt will make balls instantly instead of taking an entire day.
 
 The Lucky Number Show is daily instead of weekly.
 
@@ -45,11 +46,11 @@ You can challenge all Gym Leaders to a rematch as many times as you want after g
 
 Both Gym Leaders and the Elite Four have stronger teams for rematches similarly to the Gen 2 remakes.
 
-The 10 phone contact limit on the Pokegear is removed hence all available contacts can be registered at once.
+The 10 phone number contact limit on the Pokegear is removed hence all available contacts can be registered at once.
 
 The levels of teams regular trainers use in rematches after you complete the Power Plant quest are matching the ones in the Gen 2 remakes.
 
-The JP sprites of certain pokemon trainers and Jynx have been restored
+The JP sprites of certain pokemon trainers and Jynx have been restored.
 
 The trainer card includes an extra page for Kanto badges and all 16 badges are in color.
 
@@ -70,7 +71,7 @@ Both the Battle Tower and Buena's Password feature additional rewards.
 Carrie, the girl that enables Mystery Gift at the Goldenrod Department Store will offer
 to Mystery Gift with you once per day. The item range is exactly the same as the real
 Mystery Gift along with the ever rare Mirage and Bluesky mail and all decorations including
-the previously inaccessable Tentacool/Unown doll and the Pikachu Bed.
+the previously inaccessable Tentacool, Unown doll and the Pikachu Bed.
 
 By smashing rocks there's a chance to find certain items, including fossils. (More info below)
 
@@ -86,12 +87,12 @@ A pocket PC is given to you as a reward from the programmer in the Celadon Mansi
 
 The Celebi event has been restored. It will occur normally once you beat the Elite Four like in the Virtual Console version of Pokemon Crystal.
 
-The Kanto legendaries are placed onto the overworld, Mew included.
+All Kanto legendaries are placed onto the overworld.
 
 -What about fossil pokemon?
 
 By smashing rocks there's a chance you'll get one of three Kanto fossils. You can revive them the same way you can
-in Gen 1 at the corresponding NPC which is in the Ruins of Alph Research Center.
+in Gen 1 at the corresponding NPC which is located at the Ruins of Alph Research Center.
 
 -What are the altered evolution methods?
 
